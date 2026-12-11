@@ -186,8 +186,6 @@ def main():
                      "Purchase Price": fmt(items_sum), "Buyers Premium": fmt(premium),
                      "State Tax": fmt(tax), "Notes": f"Invoice total {fmt(invoice_total)}"})
         invoice_rows.append(len(rows) + 1)
-    print([repr(c) for c in COLUMNS])
-    print([repr(c) for c in SUM_COLUMNS])
     if rows:
         last = len(rows) + 1
         total_row = {"Item Name": "Total"}
